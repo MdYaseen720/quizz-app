@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": 2,
+      "question": "what is css",
+      "correct": "A) Computer Style Sheets",
+      "wrong1": "B) Cascading Style Sheets",
+      "wrong2": "C) Creative Style Sheets",
+      "wrong3": "D) Colourful Style Sheets",
+      "category": "",
+      "explanation": null
+    },
+    {
+      "id": 3,
+      "question": "1. What is the full form of CSS?",
+      "correct": "language",
+      "wrong1": "database",
+      "wrong2": "os",
+      "wrong3": "cn",
+      "category": "5",
+      "explanation": null
+    },
+    {
+      "id": 5,
+      "question": "Which of the following languages is used as a scripting language in the Unity 3D game engine?",
+      "correct": "C#",
+      "wrong1": "Java",
+      "wrong2": "C++",
+      "wrong3": "Objective-C",
+      "category": "Science: Computers",
+      "explanation": null
+    },
+    {
+      "id": 6,
+      "question": "What is the area of Vatican City?",
+      "correct": "0.44km^2",
+      "wrong1": "0.10km^2",
+      "wrong2": "0.86km^2",
+      "wrong3": "12.00km^2",
+      "category": "Geography",
+      "explanation": null
+    },
+    {
+      "id": 7,
+      "question": "Carcassonne is based on which French town?",
+      "correct": "Carcassonne",
+      "wrong1": "Paris",
+      "wrong2": "Marseille",
+      "wrong3": "Clermont-Ferrand",
+      "category": "Entertainment: Board Games",
+      "explanation": null
+    },
+    {
+      "id": 8,
+      "question": "In \"Resident Evil 2\", which virus was William Birkin mutated by?",
+      "correct": "G-Virus",
+      "wrong1": "T-Virus",
+      "wrong2": "C-Virus",
+      "wrong3": "E-Virus",
+      "category": "Entertainment: Video Games",
+      "explanation": null
+    }
+  ]
+}
